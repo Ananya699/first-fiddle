@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  padding-top: 70px;
+}
+
+.weblogo {
+  height: 50px;
+}
+
+.moblogo {
+  height: 40px;
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .weblogo {
+    display: none;
+  }
+  .moblogo {
+    display: inline;
+  }
+}
+
+.login-section {
+  max-width: 600px;
+}
+
+form input {
+  border: 1px solid orange;
+}
